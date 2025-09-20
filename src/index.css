@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@theme {
+    --color-primary: #1B4332;
+    --color-secondary: #40916C;
+    --color-background: #F0EFEB;
+    --color-accent:#FFBA08;
+    --color-darkText:#212529;
+
+    --color-brown-50:  #F9F4F0;
+    --color-brown-100: #EADFD6;
+    --color-brown-200: #D9C8B9;
+    --color-brown-300: #C8B19C;
+    --color-brown-400: #B79A7F;
+    --color-brown-500: #A58362;
+    --color-brown-600: #926C4E;
+    --color-brown-700: #7F573B;
+    --color-brown-800: #6C442B;
+    --color-brown-900: #59331E;
+
+    --color-yellow-50:  #FFF9E6;
+    --color-yellow-100: #FFF1BF;
+    --color-yellow-200: #FFE899;
+    --color-yellow-300: #FFDF73;
+    --color-yellow-400: #FFD64D;
+    --color-yellow-500: #FFCD26;
+    --color-yellow-600: #FFC300;
+    --color-yellow-700: #E6AF00;
+    --color-yellow-800: #B38600;
+    --color-yellow-900: #806300;
+
+    --color-beige-50:  #FDFBF9;
+    --color-beige-100: #F6F1E9;
+    --color-beige-200: #E8DDD0;
+    --color-beige-300: #DAC8B7;
+    --color-beige-400: #CCB49E;
+    --color-beige-500: #BE9F85;
+    --color-beige-600: #A8876F;
+    --color-beige-700: #91705A;
+    --color-beige-800: #7A5A46;
+    --color-beige-900: #644632;
+
+    --color-lime-50:  #F4FCE3;
+    --color-lime-100: #E9F8C5;
+    --color-lime-200: #DDF3A7;
+    --color-lime-300: #D0ED88;
+    --color-lime-400: #C4E86A;
+    --color-lime-500: #B7E24C;
+    --color-lime-600: #A0CA35;
+    --color-lime-700: #7FA129;
+    --color-lime-800: #5E791F;
+    --color-lime-900: #3E5114;
+
+  }
